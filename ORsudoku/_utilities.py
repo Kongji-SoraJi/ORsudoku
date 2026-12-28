@@ -1663,4 +1663,3 @@ def _partitionLine(self,L,criterion):
 		case 'Region':
 			runNumber = self._partitionRegion(L,[])
 	return runNumber
-				
